@@ -1,0 +1,27 @@
+.sidebar {
+    width: 220px;
+    border-radius: 12px;
+    margin-top: 200px;
+    margin: 12px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar>.menu-item>p {
+    text-align: center;
+    font-size: larger;
+}
+
+.menu-item {
+    cursor: pointer;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.menu-item:hover {
+    background-color: var(--hover);
+    /* background-color: rgb(229, 217, 217); */
+    border-radius: 12px;
+}

@@ -1,0 +1,55 @@
+.testt {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.testt.closed {
+    display: none;
+}
+
+.drawer {
+    width: 100%;
+    margin-right: 0;
+    padding-right: 8px;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    flex: 1;
+}
+
+.drawer .list-item {
+    cursor: pointer;
+}
+
+.drawer .list-item:hover {
+    background-color: #f0f0f0;
+}
+
+.bottomm {
+    padding: 8px 12px 12px;
+    font-size: 12px;
+    opacity: 0.85;
+    line-height: 1.35;
+}
+
+@media (max-width: 768px) {
+    .testt.mobile.open {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 40;
+        padding: 8px;
+    }
+
+    .drawer {
+        padding-right: 0;
+    }
+
+    .bottomm {
+        font-size: 11px;
+    }
+}

@@ -1,0 +1,131 @@
+.ctable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border-radius: 12px;
+  overflow-x: auto; /* Add this to allow horizontal scrolling */
+}
+
+.ctable-options {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.ctable-options-input {
+  border-radius: 12px;
+  border: 1.5px solid white;
+  margin: 6px;
+  padding: 12px;
+  flex: 1;
+}
+
+.ctable-options-r {
+  margin-left: 60%;
+}
+
+.ctable-options > button {
+  margin: 6px;
+  padding: 6px;
+}
+
+.ctable-header,
+.ctable-row {
+  display: flex;
+  min-width: 600px; /* Set a minimum width to ensure the ctable has enough space for all columns */
+}
+
+.ctable-header {
+  font-weight: bold;
+}
+
+.ctable-row {
+  border-bottom: 1px solid #ddd;
+}
+
+.ctable div {
+  flex: 1;
+  padding: 8px;
+  text-align: left;
+}
+
+.ctable-container {
+  position: relative;
+}
+
+.ctable-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+.pagination {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pagination li {
+  margin: 0 5px;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 4px;
+}
+
+.pagination li.active {
+  background: #4CAF50;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .ctable {
+    overflow-x: auto; /* Enable horizontal scrolling on small screens */
+  }
+
+  .ctable-body{
+    overflow-x: auto;
+  }
+
+  .ctable-options {
+    flex-direction: column; /* Stack options vertically on small screens */
+    align-items: stretch;
+  }
+
+  .ctable-options-r {
+    margin-left: 0; /* Reset margin for small screens */
+    margin-top: 10px; /* Add margin to separate from input */
+  }
+
+  .ctable-header, .ctable-row {
+    min-width: 600px; /* Ensure ctable rows and header have a minimum width */
+  }
+
+  .ctable-footer {
+    flex-direction: column; /* Stack pagination and other footer content vertically on small screens */
+  }
+
+  .pagination {
+    margin-top: 10px; /* Add margin to separate pagination from other footer content */
+  }
+}
+
+/* Custom subtle scrollbar for the table overflow */
+.custom-scrollbar::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(156, 163, 175, 0.5); /* gray-400 with opacity */
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(107, 114, 128, 0.8); /* gray-500 */
+}

@@ -1,0 +1,19 @@
+.menu-dropdown {
+    position: fixed;
+    top: 40%;
+    left: 42%;
+    z-index: 999 !important;
+    display: none;
+}
+
+.menu-dropdown.open {
+    display: block;
+}
+
+.blurry-content {
+    filter: blur(var(--blur-amount, 0));
+}
+
+.blurred-content.blur {
+    filter: blur(4px);
+}

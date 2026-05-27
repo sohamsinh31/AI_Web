@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+  font-family: inherit;
+  overflow-x: hidden;
+}
+
+/* width */
+::-webkit-scrollbar {
+  opacity: 0.5;
+  width: 5px;
+  border-radius: 10px;
+  /* Adjust the border radius to your preference */
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  opacity: 0.5;
+
+  background: transparent;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  --tw-border-opacity: 1;
+  background-color: hsla(0, 1%, 39%, 0.8);
+  border-color: rgba(255, 255, 255, var(--tw-border-opacity));
+  border-radius: 9999px;
+  border-width: 1px;
+}
+
+/* .show>.dropdown-menu {
+  display: block;
+  position: absolute;
+} */

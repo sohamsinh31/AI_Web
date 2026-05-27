@@ -1,0 +1,91 @@
+.datagrid-table {
+  border-collapse: separate;  /* instead of collapse */
+  border-spacing: 0;          /* so cells still touch */
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  width: 100%;
+}
+
+.input-grid-checkbox{
+  background: transparent;
+}
+
+.datagrid-dark {
+  background: #1f2937;
+  border-color: #94a3b8;
+  color: #e5e7eb;
+}
+
+.datagrid-light {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #111827;
+}
+
+.datagrid-dark .actions-grid,
+.datagrid-dark .datagrid-footer {
+  background: #475569;
+  color: #f8fafc;
+}
+
+.datagrid-light .actions-grid,
+.datagrid-light .datagrid-footer {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.datagrid-dark .actions-grid-searchbox {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.datagrid-light .actions-grid-searchbox {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+.datagrid-table th {
+  /* text-align: left; */
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.datagrid-table td {
+  font-size: 0.875rem;
+  /* border-bottom: 1px solid #f3f4f6; */
+}
+
+.datagrid-dark .datagrid-table thead tr {
+  background: #020617;
+  color: #f8fafc;
+}
+
+.datagrid-light .datagrid-table thead tr {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.datagrid-dark .datagrid-table tbody tr {
+  color: #e5e7eb;
+  border-bottom: 1px solid #334155;
+}
+
+.datagrid-light .datagrid-table tbody tr {
+  color: #0f172a;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.datagrid-table tr {
+  transition: background-color 0.2s ease;
+}
+
+.datagrid-dark .datagrid-table tbody tr:hover {
+  background-color: #334155;
+  color: #f8fafc;
+}
+
+.datagrid-light .datagrid-table tbody tr:hover {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}

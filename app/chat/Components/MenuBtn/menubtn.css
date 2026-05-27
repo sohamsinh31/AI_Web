@@ -1,0 +1,37 @@
+.sidemenu {
+    display: flex;
+    flex-direction: column;
+    height: calc(100dvh - 58px);
+    max-height: calc(100dvh - 58px);
+    transition: width 0.25s ease;
+    overflow: hidden;
+}
+
+.menuHeader {
+    display: flex;
+    align-items: center;
+}
+
+.sidemenu.closed .menuHeader {
+    justify-content: center;
+}
+
+.sidemenu.open .menuHeader {
+    justify-content: flex-start;
+}
+
+@media (max-width: 768px) {
+    .sidemenu.mobile {
+        position: fixed;
+        left: 0;
+        top: 56px;
+        z-index: 35;
+        background: transparent;
+        height: calc(100dvh - 56px);
+        max-height: calc(100dvh - 56px);
+    }
+
+    .sidemenu.mobile.open {
+        backdrop-filter: blur(4px);
+    }
+}
